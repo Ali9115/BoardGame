@@ -1,0 +1,23 @@
+.button-group {
+    margin-bottom: 20px;
+}
+
+button {
+    margin: 0 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #ecf0f1;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #bdc3c7;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
